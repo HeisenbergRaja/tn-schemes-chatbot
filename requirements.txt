@@ -1,0 +1,14 @@
+openai
+langchain
+transformers>=4.34.0
+torch
+sounddevice
+scipy
+numpy
+python-dotenv
+huggingface-hub
+datasets
+sentencepiece
+flask
+flask-cors
+requests
